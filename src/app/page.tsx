@@ -1,95 +1,63 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import React from 'react'
+import styles from '@/app/styles/page.module.css'
 
-export default function Home() {
+export default function page() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol>
-          <li>
-            Get started by editing <code>src/app/page.tsx</code>.
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
-
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.secondary}
-          >
-            Read our docs
-          </a>
+    <div className={styles.body}>
+       <section className={styles.heroSection} id="home">
+        <div className="container"> 
+            <div className="row align-items-center">
+                <div className={`col-lg-6 ${styles.heroContent}`}>
+                    <h1 className={styles.heroTitle}>Summer Collection 2025</h1>
+                    <p className={styles.heroSubtitle}>Discover the latest trends with up to 50% off on selected items. Limited time offer!</p>
+                    <button className={`btn btn-light ${styles.btnHero}`}>Shop Now <i className="bi bi-arrow-right"></i></button>
+                    <button className={`btn btn-outline-light ms-2 ${styles.btnHero}`}>View Collection</button>
+                </div>
+                <div className="col-lg-6 text-center d-none d-lg-block">
+                    <i className="bi bi-bag-check" style={{fontSize:" 15rem", opacity:" 0.2"}}></i>
+                </div>
+            </div>
         </div>
-      </main>
-      <footer className={styles.footer}>
-        <a
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+    </section>
+
+     <section className="py-5" id="categories">
+        <div className="container">
+            <div className="text-center mb-5">
+                <h2 className="fw-bold">Shop by Category</h2>
+                <p className="text-muted">Explore our wide range of products</p>
+            </div>
+            <div className="row g-4">
+                <div className="col-md-3 col-sm-6">
+                    <div className={`card text-center p-4 ${styles.categoryCard}`}>
+                        <i className={`bi bi-phone ${styles.categoryIcon}`}></i>
+                        <h5>Electronics</h5>
+                        <p className="text-muted mb-0">2,543 Products</p>
+                    </div>
+                </div>
+                <div className="col-md-3 col-sm-6">
+                    <div className={`card text-center p-4 ${styles.categoryCard}`}>
+                        <i className={`bi bi-person-standing ${styles.categoryIcon}`}></i>
+                        <h5>men's Fashion</h5>
+                        <p className="text-muted mb-0">4,231 Products</p>
+                    </div>
+                </div>
+                <div className="col-md-3 col-sm-6">
+                    <div className={`card text-center p-4 ${styles.categoryCard}`}>
+                        <i className={`bi bi-gem ${styles.categoryIcon}`}></i>
+                        <h5>Jewelery</h5>
+                        <p className="text-muted mb-0">1,876 Products</p>
+                    </div>
+                </div>
+                <div className="col-md-3 col-sm-6">
+                    <div className={`card text-center p-4 ${styles.categoryCard}`}>
+                        <i className={`bi bi-person-standing-dress ${styles.categoryIcon}`}></i>
+                        <h5>Women's fashion</h5>
+                        <p className="text-muted mb-0">923 Products</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> 
     </div>
-  );
+  )
 }
